@@ -1,0 +1,19 @@
+{
+  "name": "feynman-learning",
+  "description": "Feynman method learning skill suite — Socratic exploration, argument tracing, TDD-style verification, and rigorous knowledge construction",
+  "version": "0.1.0",
+  "author": {
+    "name": "s3anh"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "learning",
+    "feynman",
+    "socratic",
+    "education",
+    "tdd",
+    "math",
+    "physics"
+  ]
+}
