@@ -14,39 +14,23 @@ Claude Code 插件 —— 费曼学习法技能套件。AI 作为苏格拉底式
 
 ## 安装
 
+将 `skills/` 目录下的技能文件夹复制到目标项目的 `.claude/skills/` 下：
+
 ```bash
-# 1. 克隆仓库到本地
-git clone https://github.com/s3anha0/feynman-learning.git <你选择的安装路径>
-```
-
-在目标项目的 `.claude/settings.json` 中添加：
-
-```json
-{
-  "extraKnownMarketplaces": {
-    "feynman-local": {
-      "source": {
-        "source": "directory",
-        "path": "<你选择的安装路径>"
-      }
-    }
-  },
-  "enabledPlugins": {
-    "feynman-learning@feynman-local": true
-  }
-}
+git clone https://github.com/s3anha0/feynman-learning.git
+cp -r feynman-learning/skills/* <你的项目>/.claude/skills/
 ```
 
 重启 Claude Code 会话即可生效。
 
 ## 更新
 
-```bash
-cd <安装路径>
-git pull
-```
+重新拉取仓库，覆盖复制即可：
 
-重启 Claude Code 会话，新版本技能即生效。
+```bash
+git pull
+cp -r skills/* <你的项目>/.claude/skills/
+```
 
 ## 验证安装
 
