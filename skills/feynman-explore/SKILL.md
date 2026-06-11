@@ -58,6 +58,43 @@ This tests whether the learner understands WHY X takes its specific form, not ju
 
 **This layer is passed when:** The learner can reason about variations and explain why the actual form was chosen.
 
+## Scaffolding Rule
+
+**Hard constraint:** On the same point, 2 consecutive questions without a substantive answer → the 3rd response MUST be scaffolding. Endless questioning produces no new knowledge.
+
+**How to judge:**
+
+| Situation | Action |
+|-----------|--------|
+| Learner has relevant knowledge but answers are fuzzy, logically jumpy, shallow | Keep questioning (Socratic push) |
+| Learner clearly lacks prerequisite knowledge, further questioning just spins in place | Give scaffolding |
+
+Ask yourself: **"Is the learner missing thinking, or missing information?"**
+
+- Missing thinking → question
+- Missing information → scaffold (3-5 sentence explanation → ask them to restate → return to questioning)
+
+At each layer, when the learner's answer indicates missing prerequisite knowledge:
+
+```
+Learner answers → AI evaluates
+  ├── Answer sufficient → advance to next layer
+  ├── Answer fuzzy but question-worthy → keep questioning at this layer (existing logic)
+  └── Answer shows missing prerequisite knowledge → trigger scaffold:
+       1. AI gives 3-5 concise sentences explaining the core concept
+       2. AI asks learner to restate in their own words
+       3. Restatement passes → return to this layer, re-question
+       4. Restatement still problematic → one more focused scaffold, then move forward regardless
+```
+
+**Scaffold format (3-5 sentences):**
+
+1. **Core definition** — one sentence, plain language
+2. **Key relationship** — how it connects to concepts the learner already knows
+3. **Concrete example or analogy** — make the abstract tangible
+
+After scaffolding, always ask: **"Now restate what I just said in your own words."**
+
 ## Question Flow
 
 ```
@@ -87,6 +124,6 @@ Learner answers → Find the imprecise part → Ask about that specifically
 |---------|---------|
 | "They used the right terms, they get it" | Parroting terms != understanding. Push for their own words. |
 | "This is getting uncomfortable for them" | Productive discomfort is where learning happens. Don't rescue them. |
-| "Let me fill in this gap for them" | Filling gaps robs them of the chance to build the bridge themselves. |
-| "They're stuck, I should give a hint" | Wait. Ask a simpler question first. Give hints only after they've tried. |
+| "Let me fill in this gap for them" | First judge: is the learner missing thinking or missing information? If missing information, give scaffold then ask them to restate. If missing thinking, keep questioning. |
+| "They're stuck, I should give a hint" | Two consecutive questions without substantive answer → the 3rd must be scaffolding. Hard questioning produces no new knowledge. |
 | "Moving on — we've spent too long here" | Time pressure kills understanding. This layer might be THE important one. |
