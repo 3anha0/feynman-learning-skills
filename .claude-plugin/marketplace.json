@@ -1,0 +1,13 @@
+{
+  "name": "feynman-local",
+  "owner": {
+    "name": "s3anh"
+  },
+  "plugins": [
+    {
+      "name": "feynman-learning",
+      "source": "./",
+      "description": "费曼学习法技能套件 —— 苏格拉底式追问、推理链追踪、TDD式验证、严格知识构建"
+    }
+  ]
+}
