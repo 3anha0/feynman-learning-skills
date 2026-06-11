@@ -17,7 +17,7 @@ Claude Code 插件 —— 费曼学习法技能套件。AI 作为苏格拉底式
 将 `skills/` 目录下的技能文件夹复制到目标项目的 `.claude/skills/` 下：
 
 ```bash
-git clone https://github.com/s3anha0/feynman-learning.git
+git clone https://github.com/3anha0/feynman-learning-skills.git
 cp -r feynman-learning/skills/* <你的项目>/.claude/skills/
 ```
 
