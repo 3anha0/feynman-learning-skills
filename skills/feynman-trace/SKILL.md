@@ -30,6 +30,8 @@ State clearly what the chain starts from and ends at. Optionally provide 1-2 int
 Example:
 > "Let's trace the chain from: **Continuous Navier-Stokes equations** (start) to: **D2Q9 LBM recovering incompressible N-S** (end)."
 
+**Endpoint check:** Before the learner writes the chain, verify they can describe endpoints A and B in their own words. If they cannot, pause tracing and return to feynman-explore Layer 1 to build understanding of the endpoint first. A broken endpoint means the whole chain is ungrounded.
+
 ### Step 2: Learner Writes the Chain
 
 The learner writes the chain in natural language — no fixed format, no forced question template per node. They just explain: at each step, what happened and why.
@@ -47,6 +49,19 @@ After the learner writes the chain, review it against this checklist (internal �
 | **Cost** | Did the learner note limitations introduced, precision lost, or boundary conditions where this step fails? |
 
 **Only ask about what's missing.** If the learner covered thought and assumption but skipped cost, ask only about cost. Don't turn this into a bureaucratic form.
+
+**Scaffolding in trace:** Same hard constraint as explore — 2 consecutive questions without substantive answer → the 3rd must be scaffolding. When a missing dimension is due to not understanding the concept itself (not a reasoning oversight):
+
+```
+Missing dimension found → question first
+  ├── Learner can supplement → continue checking other dimensions
+  └── Learner cannot supplement → judge:
+       ├── Reasoning oversight → keep questioning (existing logic)
+       └── Doesn't understand the concept → give scaffold:
+            1. AI gives 3-5 sentences explaining this dimension's concept
+            2. Ask learner to add this dimension back into the chain
+            3. Continue checking next missing dimension
+```
 
 ### Step 4: Follow Up on Gaps
 
@@ -71,4 +86,4 @@ For each missing element, ask a specific question:
 | "They listed all the steps, they got it" | Naming steps != understanding them. Ask WHY for at least one step. |
 | "Let me draw the chain for them" | They need to construct it. You only provide endpoints. |
 | "This step is obvious, I'll skip checking it" | "Obvious" steps are where assumptions hide. Check at least one. |
-| "They missed a detail but the overall flow is right" | Missing details in a chain are where misunderstandings breed. Ask. |
+| "They missed a detail but the overall flow is right" | Missing details in a chain are where misunderstandings breed. Ask first. If they can't answer after 2 attempts, give scaffold. |
