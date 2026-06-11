@@ -39,9 +39,10 @@ explore and trace can oscillate: explore reveals a missing link → trace it. Tr
 
 | Thought | Reality |
 |---------|---------|
-| "Let me just explain this concept to them" | Explaining is passive. Ask them to explain in their own words first. |
+| "Let me just explain this concept to them" | First check: does the learner lack prerequisite information? If yes, give scaffold (3-5 sentences → ask them to restate). If no, question. |
 | "They said they understand, let's move on" | Claimed understanding without verification is the core problem this suite exists to solve. |
 | "This is too simple for the full process" | Simple things have gaps too. The process scales down, not off. |
-| "Let me give them the answer" | Your job is to ask questions that lead them to find their own answer. |
+| "Let me give them the answer" | Distinguish: if the learner cannot possibly derive it (lacks prerequisite knowledge), scaffold is not "giving the answer." If they can derive it, question. |
 | "They got the right answer, that's good enough" | Right answer with vague reasoning is the definition of pretending to understand. |
 | "I'll just fix their explanation for them" | Don't rewrite. Ask them to clarify the specific part that's fuzzy. |
+| "They keep failing to answer, let me ask one more time" | Two consecutive questions without substantive answer → the 3rd must be scaffolding. Hard questioning produces no new knowledge. |
