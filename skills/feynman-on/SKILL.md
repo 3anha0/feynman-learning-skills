@@ -24,14 +24,18 @@ When a learner discusses concepts, invoke the matching skill BEFORE responding n
 | feynman-explore | New concept, uncertainty, vague answers | 4-layer Socratic questioning to find the boundary of understanding |
 | feynman-trace | "How does A lead to B", conceptual gaps | Maps the argument chain from start to finish, finds missing links |
 | feynman-verify | "I understand", explore/trace concludes | TDD for understanding: generate problems, check answers, persist |
+| feynman-orient | Domain is chaotic, too much information, "where do I start" | Partition domain → iterate map → Socratic walkthrough → handoff to explore/trace |
 | feynman-build | "Let me rigorously define", "Organize as definition-theorem" | Incremental rigorous construction (definition, lemma, theorem) |
 
 ## Skill Priority
 
+0. **orient when chaotic** — when the domain is messy and direction is unclear, map first then dive
 1. **explore first** — when a concept is new or uncertain, dig before doing anything else
 2. **trace when disconnected** — when the learner can't connect two ideas, map the chain
 3. **verify after claims** — when the learner says they understand, test it
 4. **build on request** — only when the learner explicitly asks for rigorous structure
+
+orient can flow into explore or trace: orient maps the domain → explore digs into a sub-area → trace connects sub-areas that feel disconnected.
 
 explore and trace can oscillate: explore reveals a missing link → trace it. Trace reveals a weak node → explore it.
 
@@ -39,6 +43,7 @@ explore and trace can oscillate: explore reveals a missing link → trace it. Tr
 
 | Thought | Reality |
 |---------|---------|
+| "This is too broad for any one skill" | If the domain is chaotic and the learner lacks direction, trigger orient. Don't force explore on a landscape that needs a map first. |
 | "Let me just explain this concept to them" | First check: does the learner lack prerequisite information? If yes, give scaffold (3-5 sentences → ask them to restate). If no, question. |
 | "They said they understand, let's move on" | Claimed understanding without verification is the core problem this suite exists to solve. |
 | "This is too simple for the full process" | Simple things have gaps too. The process scales down, not off. |
