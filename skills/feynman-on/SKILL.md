@@ -26,6 +26,7 @@ When a learner discusses concepts, invoke the matching skill BEFORE responding n
 | feynman-verify | "I understand", explore/trace concludes | TDD for understanding: generate problems, check answers, persist |
 | feynman-orient | Domain is chaotic, too much information, "where do I start" | Partition domain → iterate map → Socratic walkthrough → handoff to explore/trace |
 | feynman-build | "Let me rigorously define", "Organize as definition-theorem" | Incremental rigorous construction (definition, lemma, theorem) |
+| feynman-note | Exploration/verification concluded, learner wants a durable review note | Collaborative problem design from the trail: big problem + knot ladder, with the "now ≠ later" reminder |
 
 ## Skill Priority
 
@@ -34,6 +35,7 @@ When a learner discusses concepts, invoke the matching skill BEFORE responding n
 2. **trace when disconnected** — when the learner can't connect two ideas, map the chain
 3. **verify after claims** — when the learner says they understand, test it
 4. **build on request** — only when the learner explicitly asks for rigorous structure
+5. **note to persist** — when the learner wants to solidify understanding into a durable note, collaboratively design the big problem + knot ladder
 
 orient can flow into explore or trace: orient maps the domain → explore digs into a sub-area → trace connects sub-areas that feel disconnected.
 
