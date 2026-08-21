@@ -17,7 +17,7 @@ Trigger automatically when:
 - Learner says "I understand now", "I got it", "That makes sense"
 - feynman-explore reaches a natural resolution (all 4 layers reasonably addressed)
 - feynman-trace completes a chain (all nodes connected with motivation and cost understood)
-- Learner wants to check if they still remember something from a previous session
+- Learner wants to check if they still remember something from a previous session (e.g., reopening a feynman-note note — climb the knots, then synthesize the big answer; a failed knot → feynman-explore)
 
 ## The RED-GREEN-REFACTOR Cycle
 
@@ -35,13 +35,13 @@ GREEN — Verify
   ↓
   Answer is self-consistent, logically complete, boundary-aware
   Problem is solved
-  Write the problem file to ~/feynman_learning/problems/<slug>.md
+  Learner wants to persist it? → feynman-note designs the durable note
 
 REFACTOR — Restate Under New Framework
   ↓
   (Later, when the knowledge framework evolves)
-  Revisit old problems — can the new framework still solve them?
-  If not, the framework or the solution needs updating
+  Reopen feynman-note notes — can the new framework still climb the knots?
+  If not, the framework or the note needs updating
 ```
 
 ## Generating Problems
@@ -66,13 +66,9 @@ A good verification problem:
 
 ### After Generating the Problem
 
-1. Write the problem file immediately:
-   - Path: `~/feynman_learning/problems/<descriptive-slug>.md`
-   - Use the problem template structure
-   - Fill in: tags, related_concepts, related_problems, title, background, problem statement
-   - Leave `## 解答` section empty
-
-2. Tell the learner the problem is written and ask them to fill in their answer.
+- Check the answer in conversation (see Assessing Answers)
+- If the learner wants to persist the problem as a durable note → transition to feynman-note, which collaboratively designs the note (big problem + knot ladder) from the exploration trail and writes the file
+- Verify no longer writes problem files directly
 
 ## Assessing Answers
 
@@ -92,35 +88,9 @@ If the answer has gaps:
 - Ask: "In your derivation, you said X leads to Y. What justifies that step?"
 - Transition to feynman-explore on the specific gap
 
-## Problem File Format
+## Problem Notes
 
-Write every verified problem to `~/feynman_learning/problems/` using this template:
-
-```
-~/feynman_learning/problems/<descriptive-slug>.md
-
----
-tags: [lbm, nondimensionalization]
-related_concepts: [[松弛时间]], [[格子单位]]
-related_problems: [[Mach数限制问题]]
----
-
-# <标题>
-
-## 题目背景
-（为什么出这道题 — 它瞄准的是理解中的哪一块模糊地带）
-
-## 题面
-（具体的推导/解释/计算要求）
-
-## 解答
-（学习者的自然推导 — 重要的步骤展开，已理解的一笔带过，深浅由学习者决定）
-```
-
-- File naming: natural description, no forced numbering or domain subdirectory
-- AI fills: tags, related_concepts, related_problems, title, background, problem statement
-- Learner fills: `## 解答`
-- `related_concepts` and `related_problems` are manually maintained Obsidian wikilinks
+Durable problem notes — file format, knot ladder, naming conventions — are designed and written by feynman-note. When the learner wants to persist a problem, transition there.
 
 ## Red Flags
 
