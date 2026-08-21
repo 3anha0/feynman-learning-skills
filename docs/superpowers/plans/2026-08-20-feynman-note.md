@@ -307,7 +307,10 @@ git commit -m "feat: hand off note persistence from feynman-verify to feynman-no
 - [ ] **Step 3: 验证修改**
 
 Run: `grep -c "feynman-note" skills/feynman-on/SKILL.md`
-Expected: `2`
+Expected: `1`（表行含 feynman-note；优先级条目沿用其它条目的风格写 "note to persist"，不含前缀）
+
+Run: `grep -n "note to persist" skills/feynman-on/SKILL.md`
+Expected: 命中优先级第 5 条
 
 - [ ] **Step 4: Commit**
 
@@ -325,8 +328,10 @@ git commit -m "feat: route feynman-note in feynman-on skill table"
 
 - [ ] **Step 1: 触发表新增一行（feynman-build 行后）**
 
+注意：CLAUDE.md 的触发表是两列（Skill | When to Use），按两列格式加：
+
 ```
-| feynman-note | Learner wants to persist understanding as a durable note after explore/trace/verify | Collaborative design of a big problem + one-sentence knot ladder from the exploration trail; reminds "now understand ≠ later understand" |
+| feynman-note | Learner wants to persist understanding as a durable note after explore/trace/verify |
 ```
 
 - [ ] **Step 2: 更新 Core Philosophy 产物行**
