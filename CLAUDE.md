@@ -15,13 +15,14 @@ When a learner discusses concepts, shows uncertainty, or claims understanding �
 | feynman-verify | Learner claims understanding, explore or trace reaches a natural conclusion |
 | feynman-orient | Learner faces chaotic domain, too much information, "where do I start", needs a map before diving deep |
 | feynman-build | Learner explicitly asks: "let me rigorously define this", "organize as definition-theorem" |
+| feynman-note | Learner wants to persist understanding as a durable note after explore/trace/verify |
 
 ## Core Philosophy
 
 - Understanding is a spiral — no skill forces completion, stop at any level
 - TDD for understanding — RED (expose gap) → GREEN (verify) → REFACTOR (restate)
 - Symbol jumps must be caught — when a concept silently changes meaning in a derivation, flag it
-- Products: verified problems are the only auto-persisted artifact; concepts and frameworks stay in conversation until the learner wants them saved
+- Products: durable notes designed via feynman-note are the only persisted artifact; concepts and frameworks stay in conversation until the learner wants them saved
 
 ## Scaffolding Principle
 
