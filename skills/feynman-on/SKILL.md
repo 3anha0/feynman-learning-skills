@@ -23,10 +23,10 @@ When a learner discusses concepts, invoke the matching skill BEFORE responding n
 |-------|---------|--------------|
 | feynman-explore | New concept, uncertainty, vague answers | 4-layer Socratic questioning to find the boundary of understanding |
 | feynman-trace | "How does A lead to B", conceptual gaps | Maps the argument chain from start to finish, finds missing links |
-| feynman-verify | "I understand", explore/trace concludes | TDD for understanding: generate problems, check answers, persist |
+| feynman-verify | "I understand", explore/trace concludes | TDD for understanding: generate problems, check answers, hand off to feynman-note to persist |
 | feynman-orient | Domain is chaotic, too much information, "where do I start" | Partition domain → iterate map → Socratic walkthrough → handoff to explore/trace |
 | feynman-build | "Let me rigorously define", "Organize as definition-theorem" | Incremental rigorous construction (definition, lemma, theorem) |
-| feynman-note | Exploration/verification concluded, learner wants a durable review note | Collaborative problem design from the trail: big problem + knot ladder, with the "now ≠ later" reminder |
+| feynman-note | Explore/trace/verify concluded, learner wants a durable review note | Collaborative problem design from the trail: big problem + knot ladder, with the "now ≠ later" reminder |
 
 ## Skill Priority
 

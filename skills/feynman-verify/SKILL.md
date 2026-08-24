@@ -1,6 +1,6 @@
 ---
 name: feynman-verify
-description: Use when the learner claims understanding, or feynman-explore/feynman-trace reaches a natural conclusion — TDD for understanding: generate problems, verify answers, persist verified problems as the only auto-saved artifact
+description: "Use when the learner claims understanding, feynman-explore or feynman-trace reaches a natural conclusion, or the learner wants to check retained understanding from a previous session"
 ---
 
 # Feynman Verify — TDD-Style Understanding Verification

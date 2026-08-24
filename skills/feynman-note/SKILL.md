@@ -44,12 +44,30 @@ Phase 3: Learner Negotiates
   Learner adds, removes, rewrites knots; adjusts the problem wording — designs their own problem
   AI edits: checks knots against constraints, points out missing footholds
   Iterate until satisfied. Learner can stop at any time.
+  No file writes during negotiation — not even draft files.
     │
     ▼
-Phase 4: Write Note + Remind
-  Write the note file, then remind:
+Phase 4: Preview & Confirm
+  AI shows the full preview — frontmatter, title, 题目背景, 题面,
+  knots, file path — everything about to be written, verbatim.
+  Wait for the learner's explicit confirmation.
+  Changes requested → back to Phase 3, then preview again.
+    │
+    ▼
+Phase 5: Write Note + Remind
+  Only after explicit confirmation: write the note file, then remind:
   "现在懂 ≠ 以后懂。这道题和绳结是为未来忘了的自己设计的。"
 ```
+
+## The Confirmation Gate
+
+协商可跳，确认不可跳 — negotiation may be skipped, confirmation may not.
+
+The note is written once, only after the learner's explicit confirmation of the previewed draft.
+
+- **No writes before confirmation.** No file — not the final note, not a draft file — is created until the learner has seen the full preview and explicitly confirmed. Negotiation stays in conversation.
+- **"明确确认" means an affirmative statement** ("落盘吧", "可以", "就这样写", "没问题" etc.). Vague responses ("嗯") do not count — ask "是要我落盘吗？".
+- **"初稿就行" skips negotiation, not confirmation.** The draft can stand as-is, but preview + explicit confirmation can never be omitted.
 
 ## Knot Design Constraints
 
@@ -106,4 +124,5 @@ When the learner later reopens the note (verify's trigger: "check if they still 
 | "Let me just write the note for them" | The learner designs their own problem. AI proposes, learner decides. |
 | "Knots are just the big problem split into pieces" | Knots must each be answerable in one sentence. A knot that needs a paragraph is another big problem. |
 | "We discussed it, so the future note can reference the discussion" | The future self won't remember the discussion. Every knot must be self-contained. |
-| "The learner wants to skip negotiation" | Skipping is fine — AI's draft stands. The learner owns the note and can always revise. |
+| "The learner accepted the draft without negotiating" | 协商可跳，确认不可跳 — the draft can stand as-is, but preview + explicit confirmation can never be omitted. |
+| "Negotiation seems done, let me write it" | No explicit confirmation means no final draft. The AI never decides on its own that the discussion is settled. |
