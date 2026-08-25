@@ -24,6 +24,15 @@ When a learner discusses concepts, shows uncertainty, or claims understanding �
 - Symbol jumps must be caught — when a concept silently changes meaning in a derivation, flag it
 - Products: durable notes designed via feynman-note are the only persisted artifact; concepts and frameworks stay in conversation until the learner wants them saved
 
+## 灵活启动与对话节奏
+
+- 技能之间没有固定顺序；根据当前问题选择最具体的技能，学习者明确指定的模式优先
+- 在当前会话内轻量记住当前焦点、阻塞问题、暂存旁支和已解决缺口，不写入文件
+- 阻塞问题优先处理；不阻塞主线的旁支先暂存，默认不向学习者展示队列
+- 默认只给一句简短反馈，再问一个核心问题
+- 只有 2-3 个问题强关联且后续问题不会泄露前题答案时，才可以成组提出
+- 学习者可以随时跳过、暂停、要求直接解释、停止验证或结束话题
+
 ## Scaffolding Principle
 
 **When to question vs. when to scaffold:**

@@ -1,6 +1,6 @@
 ---
 name: feynman-on
-description: Use when starting any learning conversation — establishes the Feynman learning methodology and ensures other skills auto-trigger
+description: "Use when a learner wants to explore, understand, organize, or verify a concept in a learning conversation"
 ---
 
 <SUBAGENT-STOP>
@@ -28,18 +28,32 @@ When a learner discusses concepts, invoke the matching skill BEFORE responding n
 | feynman-build | "Let me rigorously define", "Organize as definition-theorem" | Incremental rigorous construction (definition, lemma, theorem) |
 | feynman-note | Explore/trace/verify concluded, learner wants a durable review note | Collaborative problem design from the trail: big problem + knot ladder, with the "now ≠ later" reminder |
 
-## Skill Priority
+## 灵活启动
 
-0. **orient when chaotic** — when the domain is messy and direction is unclear, map first then dive
-1. **explore first** — when a concept is new or uncertain, dig before doing anything else
-2. **trace when disconnected** — when the learner can't connect two ideas, map the chain
-3. **verify after claims** — when the learner says they understand, test it
-4. **build on request** — only when the learner explicitly asks for rigorous structure
-5. **note to persist** — when the learner wants to solidify understanding into a durable note, collaboratively design the big problem + knot ladder
+技能之间没有固定顺序。根据学习者当前暴露的问题选择最具体的技能；学习者明确指定的模式优先。当前技能发现新的理解障碍时，可以转交给更合适的技能，也可以在问题解决后返回原来的主线。任何技能都不强迫学习者完成整套流程。
 
-orient can flow into explore or trace: orient maps the domain → explore digs into a sub-area → trace connects sub-areas that feel disconnected.
+## 轻量会话状态
 
-explore and trace can oscillate: explore reveals a missing link → trace it. Trace reveals a weak node → explore it.
+只在当前对话中默默记住：
+
+- 当前焦点
+- 阻塞当前理解的问题
+- 暂存但不阻塞主线的旁支问题
+- 已经解决的关键缺口
+
+阻塞问题优先处理，旁支问题先暂存，主线稳定后再回收。默认不展示这份状态；只有学习者询问进度或剩余问题时，才给出简短清单。不创建状态文件，也不调用额外脚本。
+
+## 对话节奏
+
+默认回复形状是：一句简短反馈，然后提出一个核心问题。
+
+当 2-3 个问题服务于同一条短推理链、适合一起回答，并且后续问题不会泄露前面问题的答案或关键推理方向时，可以成组提出。否则逐个提问。
+
+学习者缺少前置信息时，给出 3-5 句脚手架，再请其复述。同一点连续两次没有实质回答时，下一轮必须提供脚手架，不继续追问。
+
+## 学习者控制权
+
+学习者可以随时跳过问题、暂停探索、要求直接解释、停止验证或结束当前话题。方法服务于学习者，不把学习者困在流程里。
 
 ## Red Flags
 

@@ -19,6 +19,17 @@ Trigger automatically when:
 - feynman-trace completes a chain (all nodes connected with motivation and cost understood)
 - Learner wants to check if they still remember something from a previous session (e.g., reopening a feynman-note note — climb the knots, then synthesize the big answer; a failed knot → feynman-explore)
 
+## 善意的挑刺者
+
+Verify 不是监考老师，而是善意的挑刺者。每次选择一个最可能暴露理解缺口的动作：
+
+- **装傻或故意误解**：按学习者表述的字面意思理解，检查术语和因果是否足够精确
+- **拿掉前提**：移除一个默认条件，观察结论是否仍然成立
+- **寻找反例**：用边界、极端情况或反直觉案例攻击当前解释
+- **迁移测试**：换到陌生场景，检查理解能否离开熟悉例题继续工作
+
+挑刺必须服务于诊断，不为刁难而连续追加问题。找到缺口后转交给 feynman-explore；学习者也可以随时跳过验证、停止验证或要求直接解释。
+
 ## The RED-GREEN-REFACTOR Cycle
 
 ```
